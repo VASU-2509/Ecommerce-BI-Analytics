@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Raw data (large, re-downloadable from Kaggle per README)
+data/raw/*.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE files
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
